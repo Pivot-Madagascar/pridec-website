@@ -1,0 +1,97 @@
+---
+title: ""
+format: 
+  html:
+    theme: cosmo
+    css: styles.css
+page-layout: full
+---
+
+## Meet the Team
+
+<div class="grid">
+
+  <div class="g-col-12 g-col-md-4">
+  <div class="team-member">
+  <img src="/files/img/bene.png" alt="Bénédicte Razafinjato">
+  <div class="name">Bénédicte Razafinjato</div>
+  <div class="position">Director of M&E and Research</div>
+  <div class="organization">Pivot</div>
+  </div>
+  </div>
+
+  <div class="g-col-12 g-col-md-4">
+  <div class="team-member">
+  <img src="/files/img/ezra.png" alt="Ezra Mitsinjoniala">
+  <div class="name">Ezra Mitsinjoniala</div>
+  <div class="position">Infectious Disease Manager</div>
+  <div class="organization">Pivot</div>
+  </div>
+  </div>
+
+  <div class="g-col-12 g-col-md-4">
+  <div class="team-member">
+  <img src="/files/img/Rufin.png" alt="Rufin Andriandazana">
+  <div class="name">Rufin Andriandazana</div>
+  <div class="position">Digital Health Manager</div>
+  <div class="organization">Pivot</div>
+  </div>
+  </div>
+
+  <div class="g-col-12 g-col-md-4">
+  <div class="team-member">
+  <img src="/files/img/paul.png" alt="Paul Andriamanorintsoa">
+  <div class="name">Paul Andriamanorintsoa</div>
+  <div class="position">Software Developer</div>
+  <div class="organization">Pivot</div>
+  </div>
+  </div>
+
+  <div class="g-col-12 g-col-md-4">
+  <div class="team-member">
+  <img src="/files/img/dr_tiana.png" alt="Dany Bakoly Ranoaritiana">
+  <div class="name">Dany Bakoly Ranoaritiana</div>
+  <div class="position">Head of Health Survillance</div>
+  <div class="organization">Madagascar Ministry of Health</div>
+  </div>
+  </div>
+
+  <div class="g-col-12 g-col-md-4">
+  <div class="team-member">
+  <img src="/files/img/michelle.png" alt="Michelle Evans">
+  <div class="name">Michelle Evans</div>
+  <div class="position">Research Scientist</div>
+  <div class="organization">Pivot</div>
+  </div>
+  </div>
+
+</div>
+
+## Organizational Partners
+
+:::: {.columns}
+
+::: {.column width = "50%"}
+
+The PRIDE-C project is a collaboration between the health-system strengthening NGO [**Pivot**](www.pivotworks.org) and the [**Madagascar Ministry of Public Health**](http://www.sante.gov.mg/ministere-sante-publique/). It is supported by funding from Pivot and a [**Wellcome Trust**](https://wellcome.org/) Digital Technology Award (No. 226064/Z/22/Z).
+
+:::
+
+:::{.column width = "15%"}
+:::
+
+::: {.column width = "30%"}
+
+<div class="logo-row">
+
+![](files/img/pivot-logo.png)
+
+![](files/img/msanp-logo2025_o2.png)
+
+![](files/img/wellcome-logo-300x285.png)
+
+</div>
+
+:::
+
+::::

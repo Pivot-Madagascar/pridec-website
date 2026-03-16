@@ -1,0 +1,9 @@
+---
+title: "Research"
+---
+
+Scientific publications associated with the PRIDE-C project will be listed here. 
+
+Until then, please check out our presentation from the Climate and Health Africa Conference held in October 2024:
+
+![](files/presentations/CHAC2024-PRIDEC.pdf){width=100% height=600px}

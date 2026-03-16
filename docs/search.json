@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Predicting Infectious Diseases via Environment and Climate",
+    "section": "",
+    "text": "About the project\nThe PRIDE-C project follows the full life-cycle of a disease forecasting tool, from development to implementation to evaluation, to understand how disease forecasting can support public health systems. Working in Ifanadiana District in southeastern Madagascar, we use participatory research methods to co-create a disease forecasting platform with Ministry of Health partners from the district, regional, and central levels. The platform takes the form of a DHIS2 application and associated suite of open-source modeling and data processing tools written in R and Python. Partnering with a health-system strengthening organization, we are able to assess the impact of these tools on decision making processes and indicators of health system responsiveness, to evaluate the potential for scale-up.\n\n\n\n\n\n\n\n\nOur approach\n\n\n\n\nA health-system strengthening partnership\n\n\n\n\n\nSince 2014, the non-governmental organization Pivot has partnered with the Government of Madagascar to build an evidence-driven, district-level model of universal health coverage for replication throughout the country. It began in Ifanadiana District, and began expanding to all of Vatovavy region in 2024 to now serve over 800,00 people.\nWe conduct multidisciplinary scientific research and analysis to continuously inform our approach to save more lives and generate transferable lessons for health systems around the world. The PRIDE-C project began its pilot phase in Ifanadiana in 2025 and hopes to expand in Vatovavy by 2029."
+  },
+  {
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Software",
+    "section": "",
+    "text": "The PRIDE-C DHIS2 Application is a Javascript dashboard application that can be installed into DHIS2 instances. It is specifically configured to work with PRIDE-C forecasts of malaria, diarrhea disease, and acute respiratory infections among children under 5 years old. It provides a user-friendly front-end for accessing disease forecasts and climate variables through maps, time series graphs, and data tables. It is currently available in French."
+  },
+  {
+    "objectID": "software.html#pride-c-dhis2-application",
+    "href": "software.html#pride-c-dhis2-application",
+    "title": "Software",
+    "section": "",
+    "text": "The PRIDE-C DHIS2 Application is a Javascript dashboard application that can be installed into DHIS2 instances. It is specifically configured to work with PRIDE-C forecasts of malaria, diarrhea disease, and acute respiratory infections among children under 5 years old. It provides a user-friendly front-end for accessing disease forecasts and climate variables through maps, time series graphs, and data tables. It is currently available in French."
+  },
+  {
+    "objectID": "software.html#pride-c-r-package",
+    "href": "software.html#pride-c-r-package",
+    "title": "Software",
+    "section": "PRIDE-C R Package",
+    "text": "PRIDE-C R Package\nPRIDE-C is an R package that provides standardized API functionality for forecasting climate-sensitive disease from DHIS2 data. It includes functions to import data from DHIS2, process data for modeling, tune up to five different models, forecast from the tuned models, and export data back to a DHIS2 instance.\nPlease visit the PRIDE-C R package github repository or the packagew website for more information.\nIf you have questions or run into any bugs, please email us or report an issue on the github page."
+  },
+  {
+    "objectID": "software.html#pridec_gee",
+    "href": "software.html#pridec_gee",
+    "title": "Software",
+    "section": "pridec_gee",
+    "text": "pridec_gee\npridec_gee is a Python library used by the PRIDE-C project to import remotely-sensed environmental climate variables into a DHIS2 instance via Google Earth Engine. It can currently import up to 11 climate variables from satellite sensors such as MODIS, Sentinel-1, Sentinel-2 and from climate models such as FEWSNET.\nPlease visit the pridec_gee github repository for more information.\nIf you have questions or run into any bugs, please email us or report an issue on the github page."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Scientific publications associated with the PRIDE-C project will be listed here.\nUntil then, please check out our presentation from the Climate and Health Africa Conference held in October 2024:"
+  },
+  {
+    "objectID": "team.html",
+    "href": "team.html",
+    "title": "PRIDE-C",
+    "section": "",
+    "text": "Bénédicte Razafinjato\n\n\nDirector of M&E and Research\n\n\nPivot\n\n\n\n\n\n\n\nEzra Mitsinjoniala\n\n\nInfectious Disease Manager\n\n\nPivot\n\n\n\n\n\n\n\nRufin Andriandazana\n\n\nDigital Health Manager\n\n\nPivot\n\n\n\n\n\n\n\nPaul Andriamanorintsoa\n\n\nSoftware Developer\n\n\nPivot\n\n\n\n\n\n\n\nDany Bakoly Ranoaritiana\n\n\nHead of Health Survillance\n\n\nMadagascar Ministry of Health\n\n\n\n\n\n\n\nMichelle Evans\n\n\nResearch Scientist\n\n\nPivot"
+  },
+  {
+    "objectID": "team.html#meet-the-team",
+    "href": "team.html#meet-the-team",
+    "title": "PRIDE-C",
+    "section": "",
+    "text": "Bénédicte Razafinjato\n\n\nDirector of M&E and Research\n\n\nPivot\n\n\n\n\n\n\n\nEzra Mitsinjoniala\n\n\nInfectious Disease Manager\n\n\nPivot\n\n\n\n\n\n\n\nRufin Andriandazana\n\n\nDigital Health Manager\n\n\nPivot\n\n\n\n\n\n\n\nPaul Andriamanorintsoa\n\n\nSoftware Developer\n\n\nPivot\n\n\n\n\n\n\n\nDany Bakoly Ranoaritiana\n\n\nHead of Health Survillance\n\n\nMadagascar Ministry of Health\n\n\n\n\n\n\n\nMichelle Evans\n\n\nResearch Scientist\n\n\nPivot"
+  },
+  {
+    "objectID": "team.html#organizational-partners",
+    "href": "team.html#organizational-partners",
+    "title": "PRIDE-C",
+    "section": "Organizational Partners",
+    "text": "Organizational Partners\n\n\nThe PRIDE-C project is a collaboration between the health-system strengthening NGO Pivot and the Madagascar Ministry of Public Health. It is supported by funding from Pivot and a Wellcome Trust Digital Technology Award (No. 226064/Z/22/Z)."
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "Resources for conducting your own participatory modeling workshops coming soon!"
+  }
+]

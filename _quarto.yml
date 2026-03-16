@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "PRIDE-C"
+
+  favicon: "/files/img/pridec-logo-icon-noBG_SMALL.png"
+
+  navbar:
+    pinned: true
+    background: "#15505C"
+    right:
+     - text: "Team"
+       href: team.qmd
+     - software.qmd
+     - research.qmd
+     - resources.qmd
+     - icon: github
+       href: https://github.com/Pivot-Madagascar
+
+  page-footer: 
+    left: |
+      All content licensed under a {{< fa brands creative-commons >}} {{< fa brands creative-commons-by >}} {{< fa brands creative-commons-nc >}} [CC BY-NC 4.0 License](https://creativecommons.org/licenses/by-nc/4.0/)
+    center: |
+      This project is supported by a Wellcome Digital Technology Development Award. ![](files/img/wellcome-logo-300x285.png){width=10% height=auto}
+    
+    right: |
+      Made with  [Quarto](https://quarto.org/) | View the source at [{{< fa brands github >}} GitHub](UPDATE)
+
+format:
+  html:
+    theme: cosmo
+    page-layout: full
+    css: styles.css
+    fontsize: 1.2em
+
+
+
